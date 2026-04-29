@@ -1,0 +1,34 @@
+
+   info - Parameter 'db' could be a super parameter - lib\core\database\daos\auth_dao.dart:8:3 - use_super_parameters
+   info - Parameter 'db' could be a super parameter - lib\core\database\daos\nutrition_dao.dart:9:3 - use_super_parameters
+   info - Parameter 'db' could be a super parameter - lib\core\database\daos\workout_dao.dart:8:3 - use_super_parameters
+  error - Undefined class 'AuthDao' - lib\features\auth\presentation\auth_controller.dart:18:8 - undefined_class
+warning - The value of the local variable 'usuarioId' isn't used - lib\features\auth\presentation\auth_controller.dart:57:13 - unused_local_variable
+   info - Parameter 'key' could be a super parameter - lib\features\auth\presentation\onboarding_screen.dart:8:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter - lib\features\dashboard\presentation\dashboard_screen.dart:7:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:140:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:223:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:226:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:232:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:250:36 - deprecated_member_use
+  error - The named parameter 'strokeAlign' isn't defined - lib\features\dashboard\presentation\dashboard_screen.dart:277:9 - undefined_named_parameter
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:280:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\dashboard\presentation\dashboard_screen.dart:315:41 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter - lib\features\home\presentation\main_layout.dart:7:9 - use_super_parameters
+  error - Undefined class 'NutritionDao' - lib\features\nutrition\presentation\nutrition_controller.dart:20:9 - undefined_class
+  error - Target of URI doesn't exist: 'widgets/add_food_dialog.dart' - lib\features\nutrition\presentation\nutrition_screen.dart:5:8 - uri_does_not_exist
+   info - Parameter 'key' could be a super parameter - lib\features\nutrition\presentation\nutrition_screen.dart:8:9 - use_super_parameters
+  error - The method 'AddFoodDialog' isn't defined for the type '_NutritionScreenState' - lib\features\nutrition\presentation\nutrition_screen.dart:22:29 - undefined_method
+  error - The class 'EdgeInsets' doesn't have a constant constructor 'top' - lib\features\nutrition\presentation\nutrition_screen.dart:122:48 - const_with_undefined_constructor
+   info - Missing type annotation - lib\features\nutrition\presentation\nutrition_screen.dart:152:25 - strict_top_level_inference
+  error - Target of URI doesn't exist: '../nutrition_controller.dart' - lib\features\nutrition\widgets\add_food_dialog.dart:3:8 - uri_does_not_exist
+   info - Parameter 'key' could be a super parameter - lib\features\nutrition\widgets\add_food_dialog.dart:8:9 - use_super_parameters
+  error - Undefined name 'nutritionControllerProvider' - lib\features\nutrition\widgets\add_food_dialog.dart:27:17 - undefined_identifier
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\nutrition\widgets\add_food_dialog.dart:104:15 - deprecated_member_use
+  error - Undefined class 'WorkoutDao' - lib\features\workout\presentation\workout_controller.dart:21:9 - undefined_class
+  error - The getter 'platform' isn't defined for the type 'FilePicker' - lib\features\workout\presentation\workout_controller.dart:28:51 - undefined_getter
+  error - The name 'CsvToListConverter' isn't a class - lib\features\workout\presentation\workout_controller.dart:38:62 - creation_with_non_type
+   info - Parameter 'key' could be a super parameter - lib\features\workout\presentation\workout_screen.dart:8:9 - use_super_parameters
+   info - Missing type annotation - lib\features\workout\presentation\workout_screen.dart:145:28 - strict_top_level_inference
+   info - Parameter 'key' could be a super parameter - lib\features\workout\widgets\add_workout_dialog.dart:8:9 - use_super_parameters
+

@@ -1,0 +1,44 @@
+Analyzing apptrein...
+
+  error - lib\features\auth\presentation\auth_controller.dart:12:5 - The function 'StateNotifierProvider' isn't defined. Try importing the library that defines 'StateNotifierProvider', correcting the name to the name of an existing function, or defining a function named 'StateNotifierProvider'. - undefined_function
+  error - lib\features\auth\presentation\auth_controller.dart:16:30 - Classes can only extend other classes. Try specifying a different superclass, or removing the extends clause. - extends_non_class
+  error - lib\features\auth\presentation\auth_controller.dart:17:9 - Undefined class 'AuthDao'. Try changing the name to the name of an existing class, or creating a class with the name 'AuthDao'. - undefined_class
+  error - lib\features\auth\presentation\auth_controller.dart:19:41 - Too many positional arguments: 0 expected, but 1 found. Try removing the extra arguments. - extra_positional_arguments
+  error - lib\features\auth\presentation\auth_controller.dart:36:5 - Undefined name 'state'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\features\auth\presentation\auth_controller.dart:65:7 - Undefined name 'state'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\features\auth\presentation\auth_controller.dart:68:7 - Undefined name 'state'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\features\dashboard\presentation\dashboard_screen.dart:277:9 - The named parameter 'strokeAlign' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'strokeAlign'. - undefined_named_parameter
+  error - lib\features\nutrition\presentation\nutrition_controller.dart:20:9 - Undefined class 'NutritionDao'. Try changing the name to the name of an existing class, or creating a class with the name 'NutritionDao'. - undefined_class
+  error - lib\features\nutrition\presentation\nutrition_screen.dart:5:8 - Target of URI doesn't exist: 'widgets/add_food_dialog.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib\features\nutrition\presentation\nutrition_screen.dart:22:29 - The method 'AddFoodDialog' isn't defined for the type '_NutritionScreenState'. Try correcting the name to the name of an existing method, or defining a method named 'AddFoodDialog'. - undefined_method
+  error - lib\features\nutrition\presentation\nutrition_screen.dart:122:48 - The class 'EdgeInsets' doesn't have a constant constructor 'top'. Try calling a different constructor. - const_with_undefined_constructor
+  error - lib\features\nutrition\widgets\add_food_dialog.dart:3:8 - Target of URI doesn't exist: '../nutrition_controller.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib\features\nutrition\widgets\add_food_dialog.dart:27:17 - Undefined name 'nutritionControllerProvider'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+  error - lib\features\workout\presentation\workout_controller.dart:21:9 - Undefined class 'WorkoutDao'. Try changing the name to the name of an existing class, or creating a class with the name 'WorkoutDao'. - undefined_class
+  error - lib\features\workout\presentation\workout_controller.dart:28:51 - The getter 'platform' isn't defined for the type 'FilePicker'. Try importing the library that defines 'platform', correcting the name to the name of an existing getter, or defining a getter or field named 'platform'. - undefined_getter
+  error - lib\features\workout\presentation\workout_controller.dart:38:62 - The name 'CsvToListConverter' isn't a class. Try correcting the name to match an existing class. - creation_with_non_type
+  error - lib\features\workout\widgets\add_workout_dialog.dart:3:8 - Target of URI doesn't exist: '../workout_controller.dart'. Try creating the file referenced by the URI, or try using a URI for a file that does exist. - uri_does_not_exist
+  error - lib\features\workout\widgets\add_workout_dialog.dart:24:17 - Undefined name 'workoutControllerProvider'. Try correcting the name to one that is defined, or defining the name. - undefined_identifier
+warning - lib\features\auth\presentation\auth_controller.dart:52:13 - The value of the local variable 'usuarioId' isn't used. Try removing the variable or using it. - unused_local_variable
+   info - lib\core\database\daos\auth_dao.dart:8:3 - Parameter 'db' could be a super parameter. Trying converting 'db' to a super parameter. - use_super_parameters
+   info - lib\core\database\daos\nutrition_dao.dart:9:3 - Parameter 'db' could be a super parameter. Trying converting 'db' to a super parameter. - use_super_parameters
+   info - lib\core\database\daos\workout_dao.dart:8:3 - Parameter 'db' could be a super parameter. Trying converting 'db' to a super parameter. - use_super_parameters
+   info - lib\features\auth\presentation\onboarding_screen.dart:8:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:7:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:140:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:223:38 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:226:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:232:39 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:250:36 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:280:33 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\dashboard\presentation\dashboard_screen.dart:315:41 - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\home\presentation\main_layout.dart:7:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\nutrition\presentation\nutrition_screen.dart:8:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\nutrition\presentation\nutrition_screen.dart:152:25 - Missing type annotation. Try adding a type annotation. - strict_top_level_inference
+   info - lib\features\nutrition\widgets\add_food_dialog.dart:8:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\nutrition\widgets\add_food_dialog.dart:104:15 - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement. - deprecated_member_use
+   info - lib\features\workout\presentation\workout_screen.dart:8:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+   info - lib\features\workout\presentation\workout_screen.dart:145:28 - Missing type annotation. Try adding a type annotation. - strict_top_level_inference
+   info - lib\features\workout\widgets\add_workout_dialog.dart:8:9 - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter. - use_super_parameters
+
+40 issues found.
